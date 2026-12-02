@@ -30,7 +30,7 @@ A full-scale XL campaign is unnecessary at this stage. We should validate adopti
 3. **Paid: Targeted Instagram, TikTok, and YouTube campaigns - Run short-form videos demonstrating the Hidden Gem Badge. - Show the difference between endlessly browsing and confidently selecting a movie.**
 
 ## Enablement & Assets
-_(not filled in)_
+Find something worth watching without spending 20 minutes browsing.
 
 ## Ownership, Budget & Timeline
 - **Ownership & budget:** PM	Owns the launch plan, coordinates all teams, and monitors post-launch metrics.
