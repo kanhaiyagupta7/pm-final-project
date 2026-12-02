@@ -6,18 +6,18 @@
 
 ## Friction points
 
-_The biggest technical or strategic challenge you faced while developing your product concept._
+Balancing a simple user experience with measurable business outcomes was the biggest challenge. Defining clear badge eligibility rules, setting up a holdout experiment, and selecting the right success metrics required careful thought.
 
 _____
 
 ## Key learnings
 
-_A few surprising discoveries or insights you gained from the course overall._
+I learned that adding more features doesn't always create more value. Defining success metrics, tracking guardrails, and using controlled experiments help make better, data-driven product decisions.
 
 _____
 
 ## Aha! moment
 
-_Your main "aha" moment during the project process._
+My biggest Aha! moment was realizing that users don't always need more choices; they need help making better decisions. A simple Hidden Gem Badge can reduce decision fatigue and help users move from browsing to playback faster.
 
 _____
